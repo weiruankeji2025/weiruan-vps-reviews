@@ -1,0 +1,218 @@
+{
+    "disclaimer": "\u7ed3\u6784\u5316\u6d4b\u8bc4\u5e93\uff1a\u53ea\u8bb0\u5f55\u5df2\u6838\u5b9e\u7684\u4ef7\u683c/\u89c4\u683c/\u5e93\u5b58\u53e3\u5f84\u4e0e\u6765\u6e90\u65e5\u671f\uff0c\u4e0d\u7f16\u9020\u8dd1\u5206\u3001\u5ef6\u8fdf\u6216\u5e26\u5bbd\u5b9e\u6d4b\u3002\u5e93\u5b58\u65f6\u6548\u6027\u5f3a\uff0c\u4e0b\u5355\u524d\u8bf7\u5230\u5382\u5546\u5b98\u7f51\u590d\u6838\u3002\u672a\u5b9e\u6d4b\u9879\u9010\u6761\u6807\u6ce8\u3002",
+    "entries": [
+        {
+            "category": "vps",
+            "id": "dmit-lax-pro-tiny",
+            "line": "\u4e09\u7f51 CN2 GIA\uff08Pro \u7ebf\u8def\u53e3\u5f84\uff09",
+            "model": "LAX AS3 Pro TINY (pid=253)",
+            "price_amount": 11.9,
+            "price_currency": "USD",
+            "price_note": "$11.90/\u6708",
+            "price_period": "month",
+            "region": "\u6d1b\u6749\u77f6 LAX",
+            "risks": [
+                "\u70ed\u95e8\u6863\u957f\u671f\u7f3a\u8d27\uff0c\u8865\u8d27\u7a97\u53e3\u77ed"
+            ],
+            "source_label": "weiruan.org \u8865\u8d27\u6587 + \u5b98\u7f51\u6838\u5b9e",
+            "source_url": "https://weiruan.org/index.php/2026/12/21/dmit-lax-pro-restock-20261221/",
+            "specs": "\u4ee5\u5b98\u7f51\u8ba2\u8d2d\u9875\u4e3a\u51c6\uff0c\u672c\u5e93\u672a\u8bb0\u5f55\u672a\u6838\u5b9e\u7684 CPU/\u5185\u5b58/\u786c\u76d8\u6570\u5b57",
+            "stock_note": "2026-12-21 \u5b98\u7f51\u6838\u5b9e\u552e\u7f44\uff0c\u8e72\u8865\u8d27\uff1b\u5e93\u5b58\u968f\u65f6\u53d8\u5316",
+            "stock_status": "sold_out",
+            "unverified": [
+                "\u672a\u5b9e\u6d4b\u8dd1\u5206",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u672a\u8d2d\u4e70\u5b9e\u673a\u9a8c\u8bc1"
+            ],
+            "vendor": "DMIT",
+            "verified_date": "2026-12-21"
+        },
+        {
+            "category": "vps",
+            "id": "dmit-lax-pro-pocket",
+            "line": "\u4e09\u7f51 CN2 GIA\uff08Pro \u7ebf\u8def\u53e3\u5f84\uff09",
+            "model": "Pro Pocket (pid=254)",
+            "price_amount": 17.9,
+            "price_currency": "USD",
+            "price_note": "$17.90/\u6708",
+            "price_period": "month",
+            "region": "\u6d1b\u6749\u77f6 LAX",
+            "risks": [
+                "\u70ed\u95e8\u6863\u957f\u671f\u7f3a\u8d27\uff0c\u8865\u8d27\u7a97\u53e3\u77ed"
+            ],
+            "source_label": "\u8865\u8d27\u76d1\u63a7\u57fa\u7ebf\uff08\u5b98\u7f51\u53e3\u5f84\uff09",
+            "source_url": null,
+            "specs": "\u4ee5\u5b98\u7f51\u8ba2\u8d2d\u9875\u4e3a\u51c6\uff0c\u672c\u5e93\u672a\u8bb0\u5f55\u672a\u6838\u5b9e\u7684 CPU/\u5185\u5b58/\u786c\u76d8\u6570\u5b57",
+            "stock_note": "\u7eb3\u5165\u8865\u8d27\u76d1\u63a7\u8f6e\u6362\u8bd5\u8d2d\u4e24\u6863\u4e4b\u4e00\uff1b\u672c\u5e93\u4e0d\u5ba3\u79f0\u5f53\u524d\u6709\u8d27\uff0c\u4ee5\u5b98\u7f51\u8ba2\u8d2d\u9875\u4e3a\u51c6",
+            "stock_status": "unknown",
+            "unverified": [
+                "\u672a\u5b9e\u6d4b\u8dd1\u5206",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u5f53\u524d\u5e93\u5b58\u672a\u5728\u672c\u5e93\u6838\u5b9e"
+            ],
+            "vendor": "DMIT",
+            "verified_date": "2026-12-25"
+        },
+        {
+            "category": "vps",
+            "id": "hostdare-cssd2",
+            "line": "\u4ee5\u5b98\u7f51\u8ba2\u8d2d\u9875\u4e3a\u51c6\uff0c\u672c\u5e93\u672a\u8bb0\u5f55\u672a\u6838\u5b9e\u7684\u7ebf\u8def\u7ed3\u8bba",
+            "model": "CSSD2",
+            "price_amount": 115.99,
+            "price_currency": "USD",
+            "price_note": "$115.99/\u5e74",
+            "price_period": "year",
+            "region": "\u4ee5\u5b98\u7f51\u8ba2\u8d2d\u9875\u4e3a\u51c6",
+            "risks": [
+                "\u8865\u8d27\u540e\u5f88\u5feb\u552e\u7f44\uff0c\u5e74\u4ed8\u524d\u5148\u786e\u8ba4\u7eed\u8d39\u4ef7"
+            ],
+            "source_label": "\u8865\u8d27\u76d1\u63a7\u5b98\u7f51\u6838\u5b9e",
+            "source_url": null,
+            "specs": "\u4ee5\u5b98\u7f51\u8ba2\u8d2d\u9875\u4e3a\u51c6\uff0c\u672c\u5e93\u672a\u8bb0\u5f55\u672a\u6838\u5b9e\u7684 CPU/\u5185\u5b58/\u786c\u76d8\u6570\u5b57",
+            "stock_note": "2026-12-22 \u4e0e 2026-12-25 \u4e24\u6b21\u8865\u8d27\uff1b2026-12-25 14:43 \u590d\u67e5\u5df2\u8f6c 0 \u552e\u7f44",
+            "stock_status": "sold_out",
+            "unverified": [
+                "\u672a\u5b9e\u6d4b\u8dd1\u5206",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u672a\u8d2d\u4e70\u5b9e\u673a\u9a8c\u8bc1"
+            ],
+            "vendor": "HostDare",
+            "verified_date": "2026-12-25"
+        },
+        {
+            "category": "vps",
+            "id": "tarekcloud-bf25-la-ryzen-start",
+            "line": "\u4ee5\u5546\u5bb6\u9762\u677f/\u5b98\u7f51\u4e3a\u51c6\uff0c\u672c\u5e93\u672a\u8bb0\u5f55\u672a\u6838\u5b9e\u7684\u7ebf\u8def\u7ed3\u8bba",
+            "model": "BF25-LA-RYZEN-START",
+            "price_amount": 379.9,
+            "price_currency": "CNY",
+            "price_note": "\u00a5379.90/\u5e74\uff0c\u7eed\u8d39\u65e5 2027-11-28\uff08\u81ea\u7528\u5df2\u8d2d\uff09",
+            "price_period": "year",
+            "region": "\u6d1b\u6749\u77f6 LA",
+            "risks": [
+                "2GB \u5185\u5b58\u504f\u7d27\uff0c\u5efa\u7ad9\u9700\u63a7\u8d1f\u8f7d\uff1b\u5347\u7ea7\u4ef7\u4ee5\u5de5\u5355\u786e\u8ba4\u4e3a\u51c6"
+            ],
+            "source_label": "\u81ea\u7528\u9762\u677f\u5b9e\u6d4b\uff08\u670d\u52a1\u72b6\u6001\uff09",
+            "source_url": null,
+            "specs": "3 vCPU / 2GB / 40GB / 17.58TB \u6d41\u91cf / Debian 12 / KVM",
+            "stock_note": "\u81ea\u7528\u670d\u52a1 Active\uff1b\u4e0d\u4ee3\u8868\u5b98\u7f51\u5f53\u524d\u5728\u552e\u540c\u4ef7",
+            "stock_status": "owned",
+            "unverified": [
+                "\u672a\u505a\u516c\u5f00\u8dd1\u5206",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u540c\u4ef7\u65b0\u8d2d\u5e93\u5b58\u672a\u6838\u5b9e"
+            ],
+            "vendor": "TarekCloud",
+            "verified_date": "2026-12-26"
+        },
+        {
+            "category": "home-broadband",
+            "id": "ganbeiyun-home-broadband",
+            "line": "\u771f\u5bb6\u5bbd\uff08\u975e\u53cc ISP/\u5546\u5bbd\u5192\u5145\u53e3\u5f84\uff09\uff1b\u4f18\u5316\u7ebf\u8def\u9700\u53e6\u914d CN2 GIA \u4e2d\u8f6c\u7ec4\u5408",
+            "model": "\u771f\u5bb6\u5bbd",
+            "price_amount": 138,
+            "price_currency": "CNY",
+            "price_note": "\u00a5138/\u6708\uff0c80Mbps\uff0c2TB \u540e\u9650\u901f",
+            "price_period": "month",
+            "region": "\u7f8e\u56fd\uff08\u4ee5\u5b98\u7f51\u4e3a\u51c6\uff09",
+            "risks": [
+                "\u552e\u51fa\u4e0d\u9000\u3001\u7981\u5efa\u7ad9\u3001\u5546\u5bb6\u53ef\u5f3a\u5236\u6362 IP\uff08\u5b98\u7f51\u53e3\u5f84\uff09"
+            ],
+            "source_label": "\u771f\u5bb6\u5bbd\u8865\u8d27\u76d1\u63a7\u5b98\u7f51\u6838\u5b9e",
+            "source_url": null,
+            "specs": "80Mbps / 2TB \u540e\u9650\u901f\uff08\u5b98\u7f51\u53e3\u5f84\uff09",
+            "stock_note": "2026-12-25 \u66fe\u8f6c\u6709\u8d27\uff08Almost sold out\uff09\uff1b2026-12-27 02:44 \u5de1\u68c0\u5df2\u552e\u7f44",
+            "stock_status": "sold_out",
+            "unverified": [
+                "\u672a\u8d2d\u4e70\u5b9e\u673a\u9a8c\u8bc1",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u672a\u9a8c\u8bc1 IP \u7eaf\u51c0\u5ea6"
+            ],
+            "vendor": "\u5e72\u676f\u4e91",
+            "verified_date": "2026-12-27"
+        },
+        {
+            "category": "home-broadband",
+            "id": "resiux-home-broadband",
+            "line": "AT&T \u5bb6\u5bbd\uff08\u5b98\u7f51\u53e3\u5f84\uff09",
+            "model": "\u771f\u5bb6\u5bbd",
+            "price_amount": 118,
+            "price_currency": "CNY",
+            "price_note": "\u00a5118/\u6708\uff0c2T/\u6708\u5355\u5411\uff0c\u8d85\u540e\u9650\u901f 5Mbps",
+            "price_period": "month",
+            "region": "\u5fb7\u5dde / \u829d\u52a0\u54e5 AT&T",
+            "risks": [
+                "\u5f00\u901a 24 \u5c0f\u65f6\u5185\u7528\u91cf <1GB \u53ef\u5168\u9000\uff08\u5b98\u7f51\u53e3\u5f84\uff09\uff0c\u8d85\u9650\u901f\u660e\u663e"
+            ],
+            "source_label": "\u771f\u5bb6\u5bbd\u8865\u8d27\u76d1\u63a7\u5b98\u7f51\u6838\u5b9e",
+            "source_url": null,
+            "specs": "2T/\u6708\u5355\u5411\u6d41\u91cf\uff0c\u8d85\u540e\u9650\u901f 5Mbps",
+            "stock_note": "2026-12-22 \u5b98\u7f51\u6838\u67e5\u5168\u90e8\u552e\u7f44\uff1b2026-12-27 02:44 \u5de1\u68c0\u4ecd\u552e\u7f44",
+            "stock_status": "sold_out",
+            "unverified": [
+                "\u672a\u8d2d\u4e70\u5b9e\u673a\u9a8c\u8bc1",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u672a\u9a8c\u8bc1 IP \u7eaf\u51c0\u5ea6"
+            ],
+            "vendor": "ResiUX",
+            "verified_date": "2026-12-27"
+        },
+        {
+            "category": "home-broadband",
+            "id": "aaitr-home-broadband",
+            "line": "\u9759\u6001\u5bb6\u5bbd\uff08\u5b98\u7f51\u53e3\u5f84\uff09",
+            "model": "\u7f8e\u56fd\u9759\u6001\u5bb6\u5bbd",
+            "price_amount": 22.22,
+            "price_currency": "USD",
+            "price_note": "$22.22/\u6708\u8d77\uff0c100Mbps \u5cf0\u503c\uff0c2000GB \u53cc\u5411",
+            "price_period": "month",
+            "region": "\u7f8e\u56fd\uff08\u4ee5\u5b98\u7f51\u4e3a\u51c6\uff09",
+            "risks": [
+                "\u8d77\u4ef7\u6863\u4e0e\u5b9e\u9645\u53ef\u9009\u6863\u53ef\u80fd\u4e0d\u540c\uff0c\u4e0b\u5355\u524d\u590d\u6838"
+            ],
+            "source_label": "\u771f\u5bb6\u5bbd\u8865\u8d27\u76d1\u63a7\u5b98\u7f51\u6838\u5b9e",
+            "source_url": null,
+            "specs": "100Mbps \u5cf0\u503c / 2000GB \u53cc\u5411\u6d41\u91cf",
+            "stock_note": "2026-12-22 \u5b98\u7f51\u6838\u67e5\u5df2\u552e\u7f44\u53ef\u9884\u8ba2\uff1b2026-12-27 02:44 \u5de1\u68c0\u4ecd\u552e\u7f44",
+            "stock_status": "sold_out",
+            "unverified": [
+                "\u672a\u8d2d\u4e70\u5b9e\u673a\u9a8c\u8bc1",
+                "\u672a\u5b9e\u6d4b\u5ef6\u8fdf/\u5e26\u5bbd",
+                "\u672a\u9a8c\u8bc1 IP \u7eaf\u51c0\u5ea6"
+            ],
+            "vendor": "AaITR",
+            "verified_date": "2026-12-27"
+        },
+        {
+            "category": "dedicated",
+            "id": "psychz-cmetal-la",
+            "line": "\u7ebf\u8def\u4e0d\u8981\u7d27\u53e3\u5f84\u4e0b\u5165\u9009\uff1b\u672c\u5e93\u672a\u8bb0\u5f55\u672a\u6838\u5b9e\u7684\u7ebf\u8def\u7ed3\u8bba",
+            "model": "\u6d1b\u6749\u77f6 cMetal \u72ec\u7acb\u670d\u52a1\u5668",
+            "price_amount": 20,
+            "price_currency": "USD",
+            "price_note": "$20/\u6708\u6e05\u4ed3\u4ef7\uff08\u539f $70 \u780d\u81f3 $20\uff0c2026-12-14 \u81f3 21 \u65e5\u53e3\u5f84\uff09",
+            "price_period": "month",
+            "region": "\u6d1b\u6749\u77f6",
+            "risks": [
+                "\u6e05\u4ed3\u4ef7\u7eed\u8d39\u6da8\u4ef7\u98ce\u9669\u9ad8",
+                "\u6709\u4e0d\u9000\u6b3e/KYC \u53d6\u6d88\u6295\u8bc9",
+                "\u53ea\u9002\u5408\u6708\u4ed8\u8bd5\uff0c\u522b\u5e74\u4ed8\u6216\u653e\u91cd\u8981\u6570\u636e"
+            ],
+            "source_label": "\u5b98\u7f51\u6838\u67e5\uff08\u672a\u4e0b\u5355\uff09",
+            "source_url": null,
+            "specs": "E3-1230 v2\uff0c\u53ef\u9009 32G + 250G SSD \u4e0d\u52a0\u4ef7\uff0c1Gbps\uff1b\u4e0b\u5355\u987b\u624b\u52a8\u6539\u9ed8\u8ba4 16G + 1T HDD",
+            "stock_note": "2026-12-22 \u5b98\u7f51\u6807 InStock\uff1b\u5f53\u524d\u5e93\u5b58\u672a\u590d\u6838\uff0c\u4e0d\u5ba3\u79f0\u6709\u8d27",
+            "stock_status": "unknown",
+            "unverified": [
+                "\u672a\u4e0b\u5355\u5b9e\u673a\u9a8c\u8bc1",
+                "\u7eed\u8d39\u540c\u4ef7\u672a\u786e\u8ba4",
+                "\u4e0d\u9650\u6d41\u91cf\u672a\u786e\u8ba4\uff08\u5b98\u7f51\u672a\u660e\u5199\uff09",
+                "\u672a\u5b9e\u6d4b\u8dd1\u5206/\u5ef6\u8fdf"
+            ],
+            "vendor": "Psychz Networks",
+            "verified_date": "2026-12-22"
+        }
+    ],
+    "schema_version": 1,
+    "updated_at": "2026-12-27"
+}
