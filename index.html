@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>威软 VPS 测评库 · weiruan-vps-reviews</title>
+<meta name="description" content="结构化 VPS/真家宽/独立服务器测评库：只记已核实价格、规格、库存口径与来源日期，不编造跑分延迟。">
+<style>
+:root{--bg:#0a0e14;--panel:#11161f;--line:#1f2937;--text:#e5e7eb;--muted:#9ca3af;--green:#22c55e;--red:#ef4444;--amber:#f59e0b;--cyan:#22d3ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Noto Sans CJK SC",monospace}
+header,main,footer{max-width:1080px;margin:0 auto;padding:20px 16px}
+h1{font-size:26px;margin:8px 0}h1 .p{color:var(--green)}
+.sub{color:var(--muted);line-height:1.7;font-size:14px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:10px;margin:18px 0}
+input,select{width:100%;padding:11px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h2{font-size:17px;margin:0 0 6px}.price{color:var(--cyan);font-size:20px;font-weight:700}
+.meta{color:var(--muted);font-size:13px;line-height:1.75;margin-top:8px;word-break:break-word}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;border:1px solid var(--line)}
+.sold_out{color:var(--red)}.in_stock{color:var(--green)}.unknown{color:var(--amber)}.owned{color:var(--cyan)}
+.warn{color:var(--amber)}a{color:var(--cyan)}
+footer{color:var(--muted);font-size:13px;line-height:1.8}
+@media (max-width:640px){.controls{grid-template-columns:1fr}.grid{grid-template-columns:1fr}h1{font-size:22px}}
+</style>
+</head>
+<body>
+<header>
+<div class="sub">$ weiruan --vps-reviews</div>
+<h1><span class="p">&gt;</span> 威软 VPS 测评库</h1>
+<p class="sub" id="disclaimer"></p>
+<p class="sub">与补货监控、VPS 测速、IP 体检互补：这里只做结构化档案（厂商/机型/价格/线路/库存口径/来源/核实日期），不重复实时监控与测速工具。</p>
+<div class="controls">
+<input id="q" type="search" placeholder="搜索厂商 / 机型 / 线路 / 地区…" aria-label="搜索">
+<select id="cat" aria-label="分类"><option value="">全部分类</option><option value="vps">VPS</option><option value="home-broadband">真家宽</option><option value="dedicated">独立服务器</option></select>
+<select id="stock" aria-label="库存"><option value="">全部库存口径</option><option value="sold_out">售罄</option><option value="unknown">未核实</option><option value="owned">自用已购</option><option value="in_stock">有货</option></select>
+<select id="sort" aria-label="排序"><option value="default">默认排序</option><option value="price-asc">价格数值升序</option><option value="verified-desc">核实日期新→旧</option></select>
+</div>
+<p class="sub" id="count"></p>
+</header>
+<main><section class="grid" id="grid"></section></main>
+<footer>库存时效性强，下单前请到厂商官网复核价格与库存。未实测项逐条标注，本库不提供跑分/延迟结论。数据：<a href="data/reviews.json">data/reviews.json</a> · <a href="https://weiruan.org">weiruan.org</a></footer>
+<script id="reviews-data" type="application/json">{"disclaimer": "结构化测评库：只记录已核实的价格/规格/库存口径与来源日期，不编造跑分、延迟或带宽实测。库存时效性强，下单前请到厂商官网复核。未实测项逐条标注。", "entries": [{"category": "vps", "id": "dmit-lax-pro-tiny", "line": "三网 CN2 GIA（Pro 线路口径）", "model": "LAX AS3 Pro TINY (pid=253)", "price_amount": 11.9, "price_currency": "USD", "price_note": "$11.90/月", "price_period": "month", "region": "洛杉矶 LAX", "risks": ["热门档长期缺货，补货窗口短"], "source_label": "weiruan.org 补货文 + 官网核实", "source_url": "https://weiruan.org/index.php/2026/12/21/dmit-lax-pro-restock-20261221/", "specs": "以官网订购页为准，本库未记录未核实的 CPU/内存/硬盘数字", "stock_note": "2026-12-21 官网核实售罄，蹲补货；库存随时变化", "stock_status": "sold_out", "unverified": ["未实测跑分", "未实测延迟/带宽", "未购买实机验证"], "vendor": "DMIT", "verified_date": "2026-12-21"}, {"category": "vps", "id": "dmit-lax-pro-pocket", "line": "三网 CN2 GIA（Pro 线路口径）", "model": "Pro Pocket (pid=254)", "price_amount": 17.9, "price_currency": "USD", "price_note": "$17.90/月", "price_period": "month", "region": "洛杉矶 LAX", "risks": ["热门档长期缺货，补货窗口短"], "source_label": "补货监控基线（官网口径）", "source_url": null, "specs": "以官网订购页为准，本库未记录未核实的 CPU/内存/硬盘数字", "stock_note": "纳入补货监控轮换试购两档之一；本库不宣称当前有货，以官网订购页为准", "stock_status": "unknown", "unverified": ["未实测跑分", "未实测延迟/带宽", "当前库存未在本库核实"], "vendor": "DMIT", "verified_date": "2026-12-25"}, {"category": "vps", "id": "hostdare-cssd2", "line": "以官网订购页为准，本库未记录未核实的线路结论", "model": "CSSD2", "price_amount": 115.99, "price_currency": "USD", "price_note": "$115.99/年", "price_period": "year", "region": "以官网订购页为准", "risks": ["补货后很快售罄，年付前先确认续费价"], "source_label": "补货监控官网核实", "source_url": null, "specs": "以官网订购页为准，本库未记录未核实的 CPU/内存/硬盘数字", "stock_note": "2026-12-22 与 2026-12-25 两次补货；2026-12-25 14:43 复查已转 0 售罄", "stock_status": "sold_out", "unverified": ["未实测跑分", "未实测延迟/带宽", "未购买实机验证"], "vendor": "HostDare", "verified_date": "2026-12-25"}, {"category": "vps", "id": "tarekcloud-bf25-la-ryzen-start", "line": "以商家面板/官网为准，本库未记录未核实的线路结论", "model": "BF25-LA-RYZEN-START", "price_amount": 379.9, "price_currency": "CNY", "price_note": "¥379.90/年，续费日 2027-11-28（自用已购）", "price_period": "year", "region": "洛杉矶 LA", "risks": ["2GB 内存偏紧，建站需控负载；升级价以工单确认为准"], "source_label": "自用面板实测（服务状态）", "source_url": null, "specs": "3 vCPU / 2GB / 40GB / 17.58TB 流量 / Debian 12 / KVM", "stock_note": "自用服务 Active；不代表官网当前在售同价", "stock_status": "owned", "unverified": ["未做公开跑分", "未实测延迟/带宽", "同价新购库存未核实"], "vendor": "TarekCloud", "verified_date": "2026-12-26"}, {"category": "home-broadband", "id": "ganbeiyun-home-broadband", "line": "真家宽（非双 ISP/商宽冒充口径）；优化线路需另配 CN2 GIA 中转组合", "model": "真家宽", "price_amount": 138, "price_currency": "CNY", "price_note": "¥138/月，80Mbps，2TB 后限速", "price_period": "month", "region": "美国（以官网为准）", "risks": ["售出不退、禁建站、商家可强制换 IP（官网口径）"], "source_label": "真家宽补货监控官网核实", "source_url": null, "specs": "80Mbps / 2TB 后限速（官网口径）", "stock_note": "2026-12-25 曾转有货（Almost sold out）；2026-12-27 02:44 巡检已售罄", "stock_status": "sold_out", "unverified": ["未购买实机验证", "未实测延迟/带宽", "未验证 IP 纯净度"], "vendor": "干杯云", "verified_date": "2026-12-27"}, {"category": "home-broadband", "id": "resiux-home-broadband", "line": "AT&T 家宽（官网口径）", "model": "真家宽", "price_amount": 118, "price_currency": "CNY", "price_note": "¥118/月，2T/月单向，超后限速 5Mbps", "price_period": "month", "region": "德州 / 芝加哥 AT&T", "risks": ["开通 24 小时内用量 <1GB 可全退（官网口径），超限速明显"], "source_label": "真家宽补货监控官网核实", "source_url": null, "specs": "2T/月单向流量，超后限速 5Mbps", "stock_note": "2026-12-22 官网核查全部售罄；2026-12-27 02:44 巡检仍售罄", "stock_status": "sold_out", "unverified": ["未购买实机验证", "未实测延迟/带宽", "未验证 IP 纯净度"], "vendor": "ResiUX", "verified_date": "2026-12-27"}, {"category": "home-broadband", "id": "aaitr-home-broadband", "line": "静态家宽（官网口径）", "model": "美国静态家宽", "price_amount": 22.22, "price_currency": "USD", "price_note": "$22.22/月起，100Mbps 峰值，2000GB 双向", "price_period": "month", "region": "美国（以官网为准）", "risks": ["起价档与实际可选档可能不同，下单前复核"], "source_label": "真家宽补货监控官网核实", "source_url": null, "specs": "100Mbps 峰值 / 2000GB 双向流量", "stock_note": "2026-12-22 官网核查已售罄可预订；2026-12-27 02:44 巡检仍售罄", "stock_status": "sold_out", "unverified": ["未购买实机验证", "未实测延迟/带宽", "未验证 IP 纯净度"], "vendor": "AaITR", "verified_date": "2026-12-27"}, {"category": "dedicated", "id": "psychz-cmetal-la", "line": "线路不要紧口径下入选；本库未记录未核实的线路结论", "model": "洛杉矶 cMetal 独立服务器", "price_amount": 20, "price_currency": "USD", "price_note": "$20/月清仓价（原 $70 砍至 $20，2026-12-14 至 21 日口径）", "price_period": "month", "region": "洛杉矶", "risks": ["清仓价续费涨价风险高", "有不退款/KYC 取消投诉", "只适合月付试，别年付或放重要数据"], "source_label": "官网核查（未下单）", "source_url": null, "specs": "E3-1230 v2，可选 32G + 250G SSD 不加价，1Gbps；下单须手动改默认 16G + 1T HDD", "stock_note": "2026-12-22 官网标 InStock；当前库存未复核，不宣称有货", "stock_status": "unknown", "unverified": ["未下单实机验证", "续费同价未确认", "不限流量未确认（官网未明写）", "未实测跑分/延迟"], "vendor": "Psychz Networks", "verified_date": "2026-12-22"}], "schema_version": 1, "updated_at": "2026-12-27"}</script>
+<script>
+const DATA=JSON.parse(document.getElementById('reviews-data').textContent);
+const CAT={vps:'VPS','home-broadband':'真家宽',dedicated:'独立服务器'};
+const STOCK={sold_out:'售罄',in_stock:'有货',unknown:'库存未核实',owned:'自用已购'};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('disclaimer').textContent=DATA.disclaimer+' 更新：'+DATA.updated_at;
+function render(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const cat=document.getElementById('cat').value, stock=document.getElementById('stock').value, sort=document.getElementById('sort').value;
+  let rows=DATA.entries.filter(e=>(!cat||e.category===cat)&&(!stock||e.stock_status===stock)&&(!q||JSON.stringify(e).toLowerCase().includes(q)));
+  if(sort==='price-asc')rows=[...rows].sort((a,b)=>a.price_amount-b.price_amount);
+  if(sort==='verified-desc')rows=[...rows].sort((a,b)=>b.verified_date.localeCompare(a.verified_date));
+  document.getElementById('count').textContent='共 '+rows.length+' / '+DATA.entries.length+' 条';
+  document.getElementById('grid').innerHTML=rows.map(e=>`<article class="card">
+    <span class="badge">${esc(CAT[e.category]||e.category)}</span>
+    <span class="badge ${esc(e.stock_status)}">${esc(STOCK[e.stock_status]||e.stock_status)}</span>
+    <h2>${esc(e.vendor)} · ${esc(e.model)}</h2>
+    <div class="price">${esc(e.price_note)}</div>
+    <div class="meta">地区：${esc(e.region)}<br>线路：${esc(e.line)}<br>规格：${esc(e.specs)}<br>
+    库存口径：${esc(e.stock_note)}<br>核实：${esc(e.verified_date)} · 来源：${e.source_url?`<a href="${esc(e.source_url)}" rel="noopener">${esc(e.source_label)}</a>`:esc(e.source_label)}<br>
+    <span class="warn">未实测：${esc(e.unverified.join('；'))}</span><br>风险：${esc(e.risks.join('；'))}</div>
+  </article>`).join('')||'<p class="sub">无匹配条目。</p>';
+}
+['q','cat','stock','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+render();
+</script>
+</body>
+</html>
